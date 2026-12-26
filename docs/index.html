@@ -1,63 +1,154 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>FitoPlatform — бесплатная платформа для фитнеса</title>
-<meta name="description" content="Планируйте тренировки, следите за прогрессом и общайтесь с тренером. Бесплатная платформа для клиентов, тренеров и фитнес-клубов.">
-<link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fito — бесплатная платформа для планирования тренировок</title>
+  <meta name="description" content="Клиенты отмечают подходы и следят за прогрессом, тренеры составляют программы и разбирают результаты, клубы управляют командой. Платформа Fito бесплатна.">
+  <link rel="canonical" href="https://fitoplatform.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Fito">
+  <meta property="og:url" content="https://fitoplatform.com/">
+  <meta property="og:title" content="Fito — тренировки для клиентов, тренеров и клубов">
+  <meta property="og:description" content="Планируйте занятия, отмечайте подходы и обсуждайте результаты с тренером. Бесплатно для всей команды.">
+  <meta property="og:image" content="https://fitoplatform.com/training.jpg">
+  <meta property="og:image:width" content="1350">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Тренировка со штангой в зале">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" as="font" href="Manrope.ttf" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
 <header>
-<a class="brand" href="./"><img src="mark.svg" width="40" height="40" alt="">FitoPlatform</a>
-<nav><a href="#roles">Для кого</a><a href="#start">Как начать</a><a href="#faq">Вопросы</a></nav>
-<a class="login" href="https://app.fitoplatform.com/account.html?next=./#signin-form">Войти <span aria-hidden="true"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a>
+  <a class="brand" href="./" aria-label="Fito · Главная"><img src="mark.svg" width="38" height="30" alt="">Fito</a>
+  <nav aria-label="Разделы страницы">
+    <a href="#roles">Для кого</a><a href="#start">Как начать</a><a href="#faq">Вопросы</a>
+  </nav>
+  <a class="login" href="https://app.fitoplatform.com/account.html?next=./#signin-form">Войти
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+  </a>
 </header>
 <main>
-<section class="hero">
-<div class="intro">
-<div class="label">Бесплатная платформа</div>
-<h1>Весь фитнес<br><em>в одном месте</em></h1>
-<p>Планируйте тренировки, следите за прогрессом и оставайтесь на связи с тренером и&nbsp;клубом.</p>
-<div class="actions"><a class="button" href="https://app.fitoplatform.com/account.html?next=./#signup-form">Зарегистрироваться <span aria-hidden="true"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a><a href="#roles">Возможности <span aria-hidden="true"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 14l7 7 7-7"/></svg></span></a></div>
-</div>
-<div class="cover">
-<img src="training.jpg" fetchpriority="high" alt="Тренировка со штангой в зале">
-<div class="sample" aria-label="Пример тренировки">
-<div class="tick"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg></div>
-<div><small>Тренировка завершена</small><strong>Силовая тренировка</strong><small>45 мин &nbsp; · &nbsp; 6 упражнений</small></div>
-</div>
-</div>
-</section>
-<section id="roles">
-<h2>Что вы можете делать</h2>
-<div class="cards">
-<article>
-<svg viewBox="0 0 24 24"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg>
-<h3>Клиентам</h3><p>Открывайте план на сегодня, отмечайте подходы и сравнивайте рабочие веса с прошлыми тренировками.</p>
-</article>
-<article>
-<svg viewBox="0 0 24 24"><path d="m7 17 10-10M3 12l9 9M12 3l9 9M2 16l6 6M16 2l6 6"/></svg>
-<h3>Тренерам</h3><p>Составляйте программы по неделям, проверяйте результаты и отвечайте клиентам текстом или голосом.</p>
-</article>
-<article>
-<svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V4l10-2v19M15 9h5v12M9 7h2M9 11h2M9 15h2"/></svg>
-<h3>Клубам</h3><p>Приглашайте тренеров в команду, следите за остатком занятий в пакетах и просматривайте отчёты клуба.</p>
-</article>
-</div>
-</section>
-<section id="start">
-<div><h2>Как начать</h2><p>В приложении Dream Body Academy найдите форму «Регистрация» под формой входа или рядом с ней. Выберите роль, укажите почту и пароль. Подтвердите почту по ссылке из письма.</p></div>
-<div class="access"><a class="button" href="https://app.fitoplatform.com/account.html?next=./#signup-form">Зарегистрироваться <span aria-hidden="true"><svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span></a><a href="https://app.fitoplatform.com/account.html?next=./#signin-form">Уже есть аккаунт? Войти</a></div>
-</section>
-<section id="faq">
-<h2>Частые вопросы</h2>
-<details><summary>Сколько стоит доступ?</summary><p>Платформа бесплатна для клиентов, тренеров и клубов. Стоимость самих тренировок вы согласуете с тренером или клубом.</p></details>
-<details><summary>Можно заниматься самостоятельно?</summary><p>Да. Ведите дневник тренировок и следите за своими результатами без подключения тренера.</p></details>
-<details><summary>Нужно скачивать приложение?</summary><p>Нет. Откройте <a href="https://app.fitoplatform.com/">app.fitoplatform.com</a> в браузере на телефоне или компьютере.</p></details>
-<details><summary>У меня уже есть аккаунт Dream Body Academy. Что делать?</summary><p>Используйте прежнюю почту и пароль для <a href="https://app.fitoplatform.com/account.html?next=./#signin-form">входа в приложение</a>. Повторная регистрация не нужна.</p></details>
-</section>
+  <section class="hero" aria-labelledby="headline">
+    <div class="cover">
+      <img src="training.jpg" width="1350" height="900" fetchpriority="high" alt="Спортсмен поднимает штангу в зале">
+    </div>
+    <svg class="waves" viewBox="0 0 820 310" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 345 C220 142 510 407 846 0"/>
+      <path d="M3 345 C223 147 513 403 846 6"/>
+      <path d="M6 345 C226 152 516 399 846 12"/>
+      <path d="M9 345 C229 157 519 395 846 18"/>
+      <path d="M12 345 C232 162 522 391 846 24"/>
+      <path d="M15 345 C235 167 525 387 846 30"/>
+      <path d="M18 345 C238 172 528 383 846 36"/>
+      <path d="M21 345 C241 177 531 379 846 42"/>
+      <path d="M24 345 C244 182 534 375 846 48"/>
+      <path d="M27 345 C247 187 537 371 846 54"/>
+      <path d="M30 345 C250 192 540 367 846 60"/>
+      <path d="M33 345 C253 197 543 363 846 66"/>
+      <path d="M36 345 C256 202 546 359 846 72"/>
+      <path d="M39 345 C259 207 549 355 846 78"/>
+      <path d="M42 345 C262 212 552 351 846 84"/>
+      <path d="M45 345 C265 217 555 347 846 90"/>
+      <path d="M48 345 C268 222 558 343 846 96"/>
+      <path d="M51 345 C271 227 561 339 846 102"/>
+      <path d="M54 345 C274 232 564 335 846 108"/>
+      <path d="M57 345 C277 237 567 331 846 114"/>
+      <path d="M60 345 C280 242 570 327 846 120"/>
+      <path d="M63 345 C283 247 573 323 846 126"/>
+      <path d="M66 345 C286 252 576 319 846 132"/>
+      <path d="M69 345 C289 257 579 315 846 138"/>
+      <path d="M72 345 C292 262 582 311 846 144"/>
+    </svg>
+    <div class="intro">
+      <div class="badge">Бесплатная платформа</div>
+      <h1 id="headline">Тренировки<br>и прогресс<br><em>в одном месте</em></h1>
+      <p>Планируйте занятия, отмечайте подходы и&nbsp;обсуждайте результаты с&nbsp;тренером.</p>
+      <div class="actions">
+        <a class="button" href="https://app.fitoplatform.com/account.html?next=./#signup-form">Зарегистрироваться
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </a>
+        <a class="more" href="#roles">Возможности
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="sample" role="group" aria-label="Пример записи в дневнике">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>
+      <div><strong>Силовая тренировка</strong><small>6 упражнений · 45 минут</small></div>
+    </div>
+  </section>
+
+  <section id="roles" aria-labelledby="roles-title">
+    <h2 id="roles-title">Кому подходит Fito</h2>
+    <div class="cards">
+      <article>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg>
+        <h3>Клиентам</h3>
+        <p>Открывайте план на сегодня, записывайте подходы и сравнивайте рабочие веса с прошлыми тренировками.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 16 8-8M3 12l9 9M12 3l9 9M2 16l6 6M16 2l6 6M4 18l-2 2m18-14 2-2"/></svg>
+        <h3>Тренерам</h3>
+        <p>Составляйте программы по неделям, проверяйте результаты и отвечайте клиентам текстом или голосом.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V4l10-2v19M15 9h5v12M9 7h2M9 11h2M9 15h2"/></svg>
+        <h3>Клубам</h3>
+        <p>Приглашайте тренеров в команду, следите за остатком занятий в пакетах и просматривайте отчёты клуба.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="start" aria-labelledby="start-title">
+    <div>
+      <h2 id="start-title">Как начать</h2>
+      <div class="access">
+        <a class="button" href="https://app.fitoplatform.com/account.html?next=./#signup-form">Зарегистрироваться
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </a>
+        <a href="https://app.fitoplatform.com/account.html?next=./#signin-form">Уже есть аккаунт? Войти</a>
+      </div>
+    </div>
+    <ol>
+      <li>В форме регистрации выберите роль клиента, тренера или клуба.</li>
+      <li>Введите почту и придумайте пароль.</li>
+      <li>Подтвердите почту по ссылке из письма и войдите в Fito.</li>
+    </ol>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <h2 id="faq-title">Частые вопросы</h2>
+    <div>
+      <details>
+        <summary>Сколько стоит доступ?</summary>
+        <p>Fito бесплатна для клиентов, тренеров и клубов. Стоимость самих тренировок вы согласуете с тренером или клубом.</p>
+      </details>
+      <details>
+        <summary>Можно заниматься самостоятельно?</summary>
+        <p>Да. Ведите дневник тренировок и следите за своими результатами без подключения тренера.</p>
+      </details>
+      <details>
+        <summary>Нужно скачивать приложение?</summary>
+        <p>Нет. Откройте <a href="https://app.fitoplatform.com/">app.fitoplatform.com</a> в браузере на телефоне или компьютере.</p>
+      </details>
+      <details>
+        <summary>Как принять приглашение тренера?</summary>
+        <p>Откройте ссылку от тренера и укажите почту, на которую пришло приглашение. Если вы впервые в Fito, оставьте поле пароля пустым. Придёт письмо со ссылкой для завершения регистрации.</p>
+      </details>
+      <details>
+        <summary>Нужно ли регистрироваться заново после переезда CRM?</summary>
+        <p>Для <a href="https://app.fitoplatform.com/account.html?next=./#signin-form">входа в Fito</a> используйте прежнюю почту и пароль. Повторная регистрация не нужна.</p>
+      </details>
+    </div>
+  </section>
 </main>
-<footer>FitoPlatform · Dream Body Academy <a href="#">Наверх <svg class="symbol" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M5 10l7-7 7 7"/></svg></a></footer>
-</body></html>
+<footer>
+  <a class="brand" href="./"><img src="mark.svg" width="30" height="24" alt="">Fito</a>
+  <a href="#top">Наверх <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></a>
+</footer>
+</body>
+</html>
